@@ -1,11 +1,326 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="da">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body class="flex flex-col h-vh">
-    <div></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Sias konfirmation</title>
+  <style>
+    :root {
+      --baggrund: #f7f3ee;
+      --kort: #ffffff;
+      --tekst: #33302c;
+      --daempet: #736b63;
+      --accent: #a65d6b;
+      --streg: #e8ded5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 3rem 1.25rem;
+      background: var(--baggrund);
+      color: var(--tekst);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    main { max-width: 62rem; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; }
+    h1 {
+      margin: 0 0 .25rem;
+      font-size: 2.25rem;
+      font-weight: normal;
+      color: var(--accent);
+    }
+    header p { margin: 0; color: var(--daempet); font-style: italic; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1.25rem; }
+    li {
+      display: flex; flex-direction: column; overflow: hidden;
+      background: var(--kort); border: 1px solid var(--streg); border-radius: .75rem;
+    }
+    .billede {
+      position: relative; aspect-ratio: 4 / 5; flex: none;
+      margin: .75rem .75rem 0; background: #fff;
+      border: 1px solid var(--streg); border-radius: .5rem; overflow: hidden;
+    }
+    .billede img {
+      position: absolute; top: .5rem; left: .5rem;
+      width: calc(100% - 1rem); height: calc(100% - 1rem); object-fit: contain;
+    }
+    .tekst { flex: 1; display: flex; flex-direction: column; padding: 1rem 1.25rem 1.25rem; }
+    h2 { margin: 0 0 .5rem; font-size: 1.15rem; font-weight: normal; }
+    dl { margin: 0; color: var(--daempet); font-size: .95rem; }
+    dl div { display: flex; gap: .4rem; }
+    dt::after { content: ":"; }
+    dd { margin: 0; }
+    li a { flex: 1; display: flex; flex-direction: column; color: inherit; text-decoration: none; border-radius: inherit; }
+    li a:hover h2, li a:focus-visible h2 { color: var(--accent); text-decoration: underline; }
+    li a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .stjerne { position: absolute; top: .35rem; right: .6rem; z-index: 1; font-size: 2.25rem; line-height: 1; color: #e0a526; text-shadow: 0 0 3px #fff; }
+    footer { margin-top: 2.5rem; text-align: center; color: var(--daempet); font-style: italic; }
+    footer span { color: #e0a526; font-style: normal; }
+    header .besked { max-width: 32rem; margin: 1rem auto 0; font-style: normal; color: var(--tekst); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Sias konfirmation</h1>
+      <p class="besked">Skriv meget gerne til min mor, hvad du giver til mig.</p>
+    </header>
+
+    <ul>
+      <li>
+        <a href="https://www.zalando.dk/bershka-langarmet-t-shirt-multi-coloured-bej21d2px-t11.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://img01.ztat.net/article/spp-media-p1/938de6b45f844891bd931d7c53809964/646fb3e09cfb40a6bafaeb74a0d88f38.jpg?imwidth=762&amp;filter=packshot" alt="Bershka langærmet T-shirt med print" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Bershka langærmet T-shirt med print</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.zalando.dk/pullandbear-stwd-graphic-long-sleeve-t-shirt-langarmet-top-pink-puc21d3t1-j11.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://img01.ztat.net/article/spp-media-p1/f8672c2948724ab2b189154504cfd59f/df9bb2be2a3f42528aafc3eae253602a.jpg?imwidth=762&amp;filter=packshot" alt="Pull&amp;Bear langærmet top, pink" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Pull&amp;Bear langærmet top, pink</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://jbjclothing.dk/products/radiation-full-camo-tee" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://jbjclothing.dk/cdn/shop/files/Skaermbillede_2026-10-11_kl._14.56.05.png?v=1791723393" alt="Radiation full camo tee" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Radiation full camo tee</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.beautyskinhorsens.dk/products/shiseido-fino-premium-touch-hair-mask-refill-700g" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.beautyskinhorsens.dk/cdn/shop/files/shiseido-fino-premium-touch-hair-mask-652.jpg?v=1712856770" alt="Shiseido Fino hårmaske" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Shiseido Fino hårmaske</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.matas.dk/elf-cream-glide-lip-liner-mauve-aside" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://images.matas.dk/encode/609332220942_20240823110406.jpg" alt="e.l.f. Cream Glide lipliner" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>e.l.f. Cream Glide lipliner</h2>
+            <dl><div><dt>Farve</dt><dd>Mauve Aside</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.asos.com/dk/bershka/bershka-striktrje-med-rund-hals-og-raglanrmer-i-gul/prd/211278672" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://images.asos-media.com/products/bershka-striktrje-med-rund-hals-og-raglanrmer-i-gul/211278672-1-yellow" alt="Bershka striktrøje, gul" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Bershka striktrøje, gul</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.zalando.dk/next-set-of-2-200-thread-count-scallop-pillowcases-oxford-unisex-sengetoej-puder-white-nx371j0pz-a11.html?size=75x50" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://img01.ztat.net/article/spp-media-p1/b714b09443f0438a9cd9cc7626d7ec80/6ed78f777cd24f6a9f7cf90a0bb19a08.jpg?imwidth=762&amp;filter=packshot" alt="Next pudebetræk med buet kant, 2 stk." loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Next pudebetræk med buet kant, 2 stk.</h2>
+            <dl><div><dt>Farve</dt><dd>Hvid</dd></div><div><dt>Str.</dt><dd>75x50 cm</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ikea.com/dk/da/p/inner-inderpude-hvid-indendors-udendors-80550710/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.ikea.com/dk/da/images/products/inner-inderpude-hvid-indendors-udendors__1138120_pe879840_s5.jpg" alt="IKEA INNER inderpude" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>IKEA INNER inderpude</h2>
+            <dl><div><dt>Str.</dt><dd>40x58 cm</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.bigberthaoriginal.dk/products/kaempe-saekkestol-sofa-xxl-mega-mammut-imiteret-kaninpels-hvid" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://cdn.shopify.com/s/files/1/2636/2910/products/lounge-pug-kaempe-saekkestol-sofa-xxl-mega-mammut-imiteret-kaninpels-hvid_LPMEGMAMSBBRFWH_01.jpg?v=1781269437" alt="Mega Mammut sækkestol, imiteret kaninpels" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Mega Mammut sækkestol, imiteret kaninpels</h2>
+            <dl><div><dt>Farve</dt><dd>Hvid</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.raw58.dk/products/thea-puf-med-opbevaring-30-l-hvid" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.raw58.dk/cdn/shop/files/LOM015WD01-1.jpg?v=1788273436" alt="Thea puf med opbevaring, 30 L" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Thea puf med opbevaring, 30 L</h2>
+            <dl><div><dt>Farve</dt><dd>Hvid</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://trymilcopenhagen.shop/products/avenia-dekorativ-pude-i-velour-med-bogstaver-fra-a-til-z?variant=54188566217032" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://trymilcopenhagen.shop/cdn/shop/files/92_9753a5ea-6a42-4ecf-b6c4-35388c2d3c60.png?v=1790925202" alt="Avenia velourpude med bogstav" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Avenia velourpude med bogstav</h2>
+            <dl><div><dt>Bogstav</dt><dd>S</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ikea.com/dk/da/p/fejka-kunstig-potteplante-indendors-udendors-haengende-eukalyptus-00615249/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.ikea.com/dk/da/images/products/fejka-kunstig-potteplante-indendors-udendors-haengende-eukalyptus__0817871_pe774216_s5.jpg" alt="IKEA FEJKA kunstig hængeplante" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>IKEA FEJKA kunstig hængeplante</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://homedec.dk/products/navneplakat-design-selv" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://homedec.dk/cdn/shop/products/navneplakat-eget-navn-designselv.jpg?crop=center&amp;height=1200&amp;v=1615894882&amp;width=1200" alt="Navneplakat, design selv" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Navneplakat, design selv</h2>
+            <dl><div><dt>Bogstav</dt><dd>S</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ikea.com/dk/da/p/haeckhagtorn-ramme-fyr-20614116/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.ikea.com/dk/da/images/products/haeckhagtorn-ramme-fyr__1482767_pe1001130_s5.jpg" alt="IKEA HÄCKHAGTORN ramme, fyr" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>IKEA HÄCKHAGTORN ramme, fyr</h2>
+            <dl><div><dt>Str.</dt><dd>21x30 cm</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://sostrenegrene.com/da/produkter/moebler/clara-spisebordsstol-i-bouclestof-p-e530bd29" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://media.sostrenegrene.com/cdn-cgi/image/width=640,height=853,fit=cover,background=%23f9f7f0,format=webp,quality=80/catalog/266396-2-517207-003_pack_a.png" alt="CLARA spisebordsstol i bouclé" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>CLARA spisebordsstol i bouclé</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://partyking.dk/bogstav-med-led-belysning-69963.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://images.partyking.org/fit-in/1000x0/products/original/bokstav-med-led-belysning-69963-40.jpg" alt="Bogstav med LED-lys" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Bogstav med LED-lys</h2>
+            <dl><div><dt>Bogstav</dt><dd>S</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://jysk.dk/indretning/spejle/spejl-rejsby-50x100-organisk-form" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://cdn1.jysk.com/getimage/wd3.large/246459" alt="REJSBY spejl, organisk form" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>REJSBY spejl, organisk form</h2>
+            <dl><div><dt>Str.</dt><dd>50x100 cm</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ikea.com/dk/da/p/enudden-krog-hvid-80629959/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.ikea.com/dk/da/images/products/enudden-krog-hvid__1487127_pe1002692_s5.jpg" alt="IKEA ENUDDEN krog" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>IKEA ENUDDEN krog</h2>
+            <dl><div><dt>Farve</dt><dd>Hvid</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.bilka.dk/produkter/essential-makeup-spejl-med-13-led-paerer/200367685/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://digitalassets.sallinggroup.com/image/upload/e_trim/b_white,c_pad,e_sharpen:80,f_auto,q_auto,w_464,h_464/106213d1931eaea380b72873c0bfc7dc" alt="Makeupspejl med 13 LED-pærer" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Makeupspejl med 13 LED-pærer</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.beliani.dk/dobbeltseng-160-x-200-cm-lysegra-la-rochelle.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><span class="stjerne" role="img" aria-label="Ønsker mig ekstra meget">★</span><img src="https://pictureserver.net/pic_storage/pic/f0/63/undef_src_sa_picid_904485_x_1000_type_whitesh_image.webp?ver=12" alt="LA ROCHELLE seng, 160x200 cm" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>LA ROCHELLE seng, 160x200 cm</h2>
+            <dl><div><dt>Farve</dt><dd>Lysegrå</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://c-centrum.dk/vare/medalje-ophaeng-ilovedancing-sort/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://c-centrum.dk/wp-content/uploads/2023/11/ILOVEDANCING-Sort-Medaljeophaeng.webp" alt="Medaljeophæng “I love dancing”" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Medaljeophæng “I love dancing”</h2>
+            <dl><div><dt>Farve</dt><dd>Sort</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://josephinenord.dk/products/sunset-halskaede-18k-guldbelagt" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://josephinenord.dk/cdn/shop/files/JosephineNordPack18_16660ccd-21b5-4b0f-a4ae-f2f8d73b92bb.jpg?v=1755809859&amp;width=1200" alt="Sunset halskæde, 18K guldbelagt" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Sunset halskæde, 18K guldbelagt</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www2.hm.com/da_dk/productpage.1339227002.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://image.hm.com/assets/hm/05/08/05082771df9cc40fd57e43625819ea4d488b8484.jpg?imwidth=820" alt="H&amp;M natbukser i flonel" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>H&amp;M natbukser i flonel</h2>
+            <dl><div><dt>Farve</dt><dd>Marineblå, ternet</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.zalando.dk/anna-field-set-pyjamaser-pink-an681p05i-j11.html" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://img01.ztat.net/article/spp-media-p1/2f286dd1de8e444caf517634ba5f46e0/7f2b46fe3f294ff0b0554383ddef0021.jpg?imwidth=762&amp;filter=packshot" alt="Anna Field natsæt, pink" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Anna Field natsæt, pink</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.matas.dk/maybelline-new-york-grippy-makeup-fikseringsspray-100-ml" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://images.matas.dk/encode/3600531721527_20260624180300.jpg" alt="Maybelline Grippy fikseringsspray, 100 ml" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Maybelline Grippy fikseringsspray, 100 ml</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.power.dk/mobil-og-foto/mobiltelefoner/apple-iphone-18-pro-256-gb-soelv/p-4532292/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://media.power-cdn.net/images/h-e91f21d92e6d85fceb91da204bbeeca1/products/4532292/4532292_2_1200x1200_w_g.jpg" alt="Apple iPhone 18 Pro, 256 GB" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Apple iPhone 18 Pro, 256 GB</h2>
+            <dl><div><dt>Farve</dt><dd>Sølv</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.matas.dk/prada-paradoxe-eau-de-parfum" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://images.matas.dk/encode/3614273760713_20260831181117.jpg" alt="Prada Paradoxe eau de parfum, 30 ml" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Prada Paradoxe eau de parfum, 30 ml</h2>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ok-living.dk/Skrivebord-Albano-Hvid-90-x-51.6-cm-Vicco/425142196513301" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://cloud.ok-living.de/webp/000/002/496/000002496227.webp" alt="Albano skrivebord, 90 x 51,6 cm" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>Albano skrivebord, 90 x 51,6 cm</h2>
+            <dl><div><dt>Farve</dt><dd>Hvid</dd></div></dl>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.ikea.com/dk/da/p/besta-hylde-egetraesmonster-med-hvid-bejdse-20295548/" target="_blank" rel="noopener noreferrer">
+          <div class="billede"><img src="https://www.ikea.com/dk/da/images/products/besta-hylde-egetraesmonster-med-hvid-bejdse__0640695_pe699995_s5.jpg" alt="IKEA BESTÅ hylde, egetræsmønster" loading="lazy" referrerpolicy="no-referrer"></div>
+          <div class="tekst">
+            <h2>IKEA BESTÅ hylde, egetræsmønster</h2>
+            <dl><div><dt>Str.</dt><dd>56x16 cm</dd></div></dl>
+          </div>
+        </a>
+      </li>
+    </ul>
+    <footer>Dem med stjerner ønsker jeg mig ekstra meget <span aria-hidden="true">★</span></footer>
+  </main>
+</body>
 </html>
